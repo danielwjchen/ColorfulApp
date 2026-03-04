@@ -25,8 +25,8 @@ struct WindowAccessor: NSViewRepresentable {
     let view = NSView()
     DispatchQueue.main.async {
       if let window = view.window {
-        // Set the actual window background color
-        window.backgroundColor = NSColor.red
+        window.backgroundColor = NSColor(
+          red: 53 / 255, green: 126 / 255, blue: 60 / 255, alpha: 1.0)
         window.isMovableByWindowBackground = true
       }
     }
